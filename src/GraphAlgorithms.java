@@ -33,7 +33,6 @@ public class GraphAlgorithms {
     }
 
     /**
-
     * Determine if there is a path between two vertices. Implement using
     * BFS.
     *

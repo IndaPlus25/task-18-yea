@@ -13,8 +13,7 @@ import java.util.Map;
 public class Graph {
     /**
      * The map edges[v] contains the key-value pair (w, c) if there is an edge from
-     * v to w; c is the cost assigned to this edge. The maps may be null and are
-     * allocated only when needed.
+     * v to w; c is the cost assigned to this edge.
      */
     private final Map<Integer, Integer>[] edges;
 
@@ -58,6 +57,15 @@ public class Graph {
         return -1;
     }
 
+    /**
+    * Helper function that determines if v is a valid vertex in the graph.
+    *
+    * @param v vertex
+    * @return boolean result for presence of vertex v
+    */
+    private boolean validEdge(int v) {
+        return v >= 0 && v < edges.length;
+    }
 
     /**
      * Returns the outdegree of vertex v.
@@ -67,6 +75,9 @@ public class Graph {
      * @throws IllegalArgumentException if v is out of range
      */
     public int degree(int v) throws IllegalArgumentException {
+        if (!validEdge(v))
+            throw new IllegalArgumentException();
+
         return -1;
     }
 

@@ -1,13 +1,18 @@
 ### Deadline:
-This work should be completed before the exercise **Friday 26th February**.
+This work should be completed before the exercise **Friday 25th February**.
 
 ### Instructions
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-20/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-21/course-instructions#assignments).
 
 ### Preparation
-No OLI material this week, but the former course text is still available:
 
+You must read and answer the questions in the OLI material:
+
+- Read [Module 8: Graphs](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=4664ba83ac1f08881edad8194c211034)
+  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht21`
+
+You may also want to read the former course text:
 * [Introduction to graph algorithms: definitions and examples](https://yourbasic.org/algorithms/graph/)
 
 ### Task 1 - Implement Graph
@@ -31,7 +36,26 @@ methods must be implemented:
 -  `int numEdges()` - return the number of edges in the graph
 
 - `int degree(int v)` - return the out degree of vertex v. Note that you must
-  handle illegal cases if an invalid vertex is provided, i.e. not in the graph
+  handle illegal cases if an invalid vertex is provided, i.e. not in the graph.
+
+> ***Assistants note:*** We need to test for valid edges, i.e. the provided
+> vertex v exists in the graph, otherwise we throw an exception. We provide a
+> helper function `validEdge(int v)` to use when you have one or two vertices to
+> consider. For example:
+
+```java
+if (!validEdge(v)) {
+    throw new IllegalArgumentException();
+}
+```
+
+or
+
+```java
+if (!validEdge(v) || !validEdge(w)) {
+    throw new IllegalArgumentException();
+}
+```
 
 - `Iterator<Integer> neighbors(int v)` - Returns an iterator of vertices
   adjacent to `v`. Note, referring to the [HashMap API
