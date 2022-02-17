@@ -8,7 +8,9 @@ import java.util.Queue;
  * @author [Name]
  * @version [Date]
  */
+
 public class GraphAlgorithms {
+
     /**
     * Determines if a component has a cycle.
     *
@@ -43,5 +45,5 @@ public class GraphAlgorithms {
     */
     public static boolean hasPath(Graph g, int v, int w) {
         return false;
-        }
     }
+}
