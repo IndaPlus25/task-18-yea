@@ -281,27 +281,6 @@ public class GraphTest {
     }
 
     @Test
-    public void hasEdgeIsTrueWhenEdgeWasAddedWithadd() {
-        // Arrange
-        int fromA = 0;
-        int fromB = 0;
-        int toB = 3;
-
-        graph.add(fromA, fromA, NO_COST);
-        graph.add(fromB, toB, NO_COST);
-
-        // Act
-        boolean hasEdgeA = graph.hasEdge(fromA, fromA);
-        boolean hasEdgeB = graph.hasEdge(fromB, toB);
-        boolean hasEdgeBReverse = graph.hasEdge(toB, fromB);
-
-        // Assert
-        assertThat(hasEdgeA, equalTo(true));
-        assertThat(hasEdgeB, equalTo(true));
-        assertThat(hasEdgeBReverse, equalTo(true));
-    }
-
-    @Test
     public void hasEdgeIsTrueWhenEdgeWasAddedWithAddWithCost() {
         // Arrange
         int fromA = 0;
@@ -319,28 +298,6 @@ public class GraphTest {
         // Assert
         assertThat(hasEdgeA, equalTo(true));
         assertThat(hasEdgeB, equalTo(true));
-    }
-
-    @Test
-    public void hasEdgeIsTrueWhenEdgeWasAddedWithaddWithCost() {
-        // Arrange
-        int fromA = 0;
-        int fromB = 0;
-        int toB = 3;
-        int cost = 10;
-
-        graph.add(fromA, fromA, cost);
-        graph.add(fromB, toB, cost);
-
-        // Act
-        boolean hasEdgeA = graph.hasEdge(fromA, fromA);
-        boolean hasEdgeB = graph.hasEdge(fromB, toB);
-        boolean hasEdgeBReverse = graph.hasEdge(toB, fromB);
-
-        // Assert
-        assertThat(hasEdgeA, equalTo(true));
-        assertThat(hasEdgeB, equalTo(true));
-        assertThat(hasEdgeBReverse, equalTo(true));
     }
 
     @Test
@@ -413,30 +370,6 @@ public class GraphTest {
         // Assert
         assertThat(actualCostA, equalTo(expectedCost));
         assertThat(actualCostB, equalTo(expectedCost));
-    }
-
-    @Test
-    public void costIsCorrectWhenEdgeWasAddedWithaddWithCost() {
-        // Arrange
-        int fromA = 0;
-        int fromB = 0;
-        int toB = 3;
-        int expectedCost = 43;
-
-        graph.add(fromA, fromA, expectedCost / 2);
-        // overwrite cost
-        graph.add(fromA, fromA, expectedCost);
-        graph.add(fromB, toB, expectedCost);
-
-        // Act
-        int actualCostA = graph.cost(fromA, fromA);
-        int actualCostB = graph.cost(fromB, toB);
-        int actualCostReverseB = graph.cost(toB, fromB);
-
-        // Assert
-        assertThat(actualCostA, equalTo(expectedCost));
-        assertThat(actualCostB, equalTo(expectedCost));
-        assertThat(actualCostReverseB, equalTo(expectedCost));
     }
 
     @Test

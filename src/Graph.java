@@ -63,7 +63,7 @@ public class Graph {
     * @param v vertex
     * @return boolean result for presence of vertex v
     */
-    private boolean validEdge(int v) {
+    private boolean validVertex(int v) {
         return v >= 0 && v < edges.length;
     }
 
@@ -75,7 +75,7 @@ public class Graph {
      * @throws IllegalArgumentException if v is out of range
      */
     public int degree(int v) throws IllegalArgumentException {
-        if (!validEdge(v))
+        if (!validVertex(v))
             throw new IllegalArgumentException();
 
         return -1;

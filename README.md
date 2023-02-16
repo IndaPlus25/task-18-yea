@@ -1,21 +1,35 @@
-### Deadline:
-This work should be completed before the exercise **Friday 25th February**.
+# Graphs
+Graphs are the most flexible datastructure in terms of what they can model. Whether it is a map of the Internet or our own tunnel-bana network, graphs can be used as an abstract representation to both model real world situations and solve problems that emerge. As a consequence of this flexibility, much effort must be taken to find efficient algorithms that can traverse graphs wihout wasting too much time/space.
 
-### Instructions
+### 💀 Deadline
+This work should be completed before the exercise on **Friday 24th February**.
+
+### 👩‍🏫 Instructions
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-21/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-22/course-instructions#assignments).
 
-### Preparation
+### 📝 Preparation
+- Read and answer questions in [Module 8: Graphs](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=8af631bfac1f08880a05aea99b565d1b)
+  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht22`
+- You may also want to read the former course text:
+  - [Introduction to graph algorithms: definitions and examples](https://yourbasic.org/algorithms/graph/)
 
-You must read and answer the questions in the OLI material:
+### ✅ Learning Goals
+* Implementing a graph data structure using hashtables
+* Designing graph algorithms to detect cycles and find paths between vertices
 
-- Read [Module 8: Graphs](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=4664ba83ac1f08881edad8194c211034)
-  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht21`
+### 🚨 Troubleshooting Guide
+If you have any questions or problems, follow this procedure: <br/>
 
-You may also want to read the former course text:
-* [Introduction to graph algorithms: definitions and examples](https://yourbasic.org/algorithms/graph/)
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-22/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-22/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
 
-### Task 1 - Implement Graph
+We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services  🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
+
+### 🏛 Assignment
+
+#### Task 1 - Implement Graph
 
 The first task is to provide an implementation of a Graph. There is some starter
 code in [src/Graph.java](src/Graph.java) that you should review.
@@ -40,11 +54,11 @@ methods must be implemented:
 
 > ***Assistants note:*** We need to test for valid edges, i.e. the provided
 > vertex v exists in the graph, otherwise we throw an exception. We provide a
-> helper function `validEdge(int v)` to use when you have one or two vertices to
+> helper function `validVertex(int v)` to use when you have one or two vertices to
 > consider. For example:
 
 ```java
-if (!validEdge(v)) {
+if (!validVertex(v)) {
     throw new IllegalArgumentException();
 }
 ```
@@ -52,7 +66,7 @@ if (!validEdge(v)) {
 or
 
 ```java
-if (!validEdge(v) || !validEdge(w)) {
+if (!validVertex(v) || !validVertex(w)) {
     throw new IllegalArgumentException();
 }
 ```
@@ -86,7 +100,7 @@ if (!validEdge(v) || !validEdge(w)) {
 > ***Assistants note:*** We do not make use of weighted edges in this task, but
 > it is useful if you want to explore algorithms for finding the shortest path.
 
-### Task 2 - Find Cycles using DFS
+#### Task 2 - Find Cycles using DFS
 
 Depth first search (DFS) traverses a graph by repeatedly picking a random path
 from a given vertex and following it until there are no new vertices to visit.
@@ -167,7 +181,7 @@ single or multiple components.
 > ***Assistants note:*** When solving this problem, keep in mind that a graph
 > can contain multiple *components* to avoid false negatives.
 
-### Task 3 - Find Paths using BFS
+#### Task 3 - Find Paths using BFS
 
 Breadth first search (BFS) traverses a graph by simultaneously following *every*
 path from a given vertex until all vertices have been visited. BFS is also
@@ -248,7 +262,18 @@ Your task is to implement the following:
   a BFS traversal that confirms if a path exists between vertices `from` and
   `to`.
 
+### Testing
+
 Finally you should complete the test suite for the algorithms.
 [src/GraphAlgorithmsTest.java](src/GraphAlgorithmsTest.java) contains some test
 methods to get you started, but you must fix the tests that currently are not
 implemented.
+
+### 🙏 Acknowledgment
+This task was designed by:               <br>
+Glen Olsson                              <br>
+Linus Ringvall                           <br> 
+Simon Larsén                             <br>
+Anton Lyxell                             <br>
+Stefan Nilsson                           <br>
+Ric Glassey                              <br>
