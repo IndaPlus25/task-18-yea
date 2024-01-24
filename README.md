@@ -2,17 +2,17 @@
 Graphs are the most flexible datastructure in terms of what they can model. Whether it is a map of the Internet or our own tunnel-bana network, graphs can be used as an abstract representation to both model real world situations and solve problems that emerge. As a consequence of this flexibility, much effort must be taken to find efficient algorithms that can traverse graphs wihout wasting too much time/space.
 
 ### 💀 Deadline
-This work should be completed before the exercise on **Friday 24th February**.
+This work should be completed before the exercise on **Friday 23rd February**.
 
 ### 👩‍🏫 Instructions
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-22/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-23/course-instructions#assignments).
 
 ### 📝 Preparation
-- Read and answer questions in [Module 8: Graphs](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=8af631bfac1f08880a05aea99b565d1b)
-  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht22`
-- You may also want to read the former course text:
-  - [Introduction to graph algorithms: definitions and examples](https://yourbasic.org/algorithms/graph/)
+- Read and answer all questions in Module 9: [Graphs](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/graphs)
+- You can access the OLI material both:
+  - via Canvas (see the [OLI Torus SE](https://canvas.kth.se/courses/42831/external_tools/4248) link in the left menu)
+  - or directly at this [webpage](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/graphs)
 
 ### ✅ Learning Goals
 * Implementing a graph data structure using hashtables
@@ -21,8 +21,8 @@ For instructions on how to do and submit the assignment, please see the
 ### 🚨 Troubleshooting Guide
 If you have any questions or problems, follow this procedure: <br/>
 
-1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-22/help/issues). Are other students asking about your problem?
-2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-22/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-23/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-23/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
 3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
 
 We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services  🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
