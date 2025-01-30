@@ -92,12 +92,12 @@ public class GraphAlgorithmsTest {
     }
 
     @Test
-        public void verteciesOnDifferentComponentsHasPathIsFalse() {
+        public void verticesOnDifferentComponentsHasPathIsFalse() {
         fail("Not implemented!");
     }
 
     @Test
-    public void graphWithVerteciesWithoutEdgesHasPathIsFalse() {
+    public void graphWithVerticesWithoutEdgesHasPathIsFalse() {
         fail("Not implemented!");
     }
 }
