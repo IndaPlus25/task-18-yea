@@ -1,34 +1,39 @@
 # Graphs
+
 Graphs are the most flexible datastructure in terms of what they can model. Whether it is a map of the Internet or our own tunnel-bana network, graphs can be used as an abstract representation to both model real world situations and solve problems that emerge. As a consequence of this flexibility, much effort must be taken to find efficient algorithms that can traverse graphs wihout wasting too much time/space.
 
 ### 💀 Deadline
-This work should be completed before the exercise on **Friday 21st February**.
+
+This work should be completed before the exercise on **Friday 20th February**.
 
 ### 👩‍🏫 Instructions
+
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-24/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-25/course-instructions#assignments).
 
 ### 📝 Preparation
 
 - Review the lecture slides on [Graphs](https://docs.google.com/presentation/d/1v5P6D5_OkAQNGJFVdy1PjqY-grULWeMqSZjK10_Wlqk/edit#slide=id.p) and [Traversals](https://docs.google.com/presentation/d/1JDa7IZNKHjHEK597Whb6HJTCxtz2GBghkFPC3vSclcI/edit#slide=id.p)
-- Read and answer all questions in [Module 9: Graphs](https://qbl.sys.kth.se/sections/dd1338_ht24_algorithms_and_dat/container/graphs)
+- Read and answer all questions in [Module 9: Graphs](https://qbl.sys.kth.se/sections/dd1338_algorithms_and_data_str/container/graphs)
 
 ### ✅ Learning Goals
+
 * Implementing a graph data structure using hashtables
 * Designing graph algorithms to detect cycles and find paths between vertices
 
 ### 🚨 Troubleshooting Guide
+
 If you have any questions or problems, follow this procedure: <br/>
 
-1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-24/help/issues). Are other students asking about your problem?
-2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-24/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-25/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-25/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
 3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
 
 We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services  🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
 
 ### 🏛 Assignment
 
-#### Task 1 - Implement Graph
+#### Task 18.1 - Implement Graph
 
 The first task is to provide an implementation of a Graph. There is some starter
 code in [src/Graph.java](src/Graph.java) that you should review.
@@ -99,7 +104,9 @@ if (!validVertex(v) || !validVertex(w)) {
 > ***Assistants note:*** We do not make use of weighted edges in this task, but
 > it is useful if you want to explore algorithms for finding the shortest path.
 
-#### Task 2 - Find Cycles using DFS
+[Open an issue for Task 18.1](../../issues/new?title=Implement%20a%20Graph)
+
+#### Task 18.2 - Find Cycles using DFS
 
 Depth first search (DFS) traverses a graph by repeatedly picking a random path
 from a given vertex and following it until there are no new vertices to visit.
@@ -180,7 +187,9 @@ single or multiple components.
 > ***Assistants note:*** When solving this problem, keep in mind that a graph
 > can contain multiple *components* to avoid false negatives.
 
-#### Task 3 - Find Paths using BFS
+[Open an issue for Task 18.2](../../issues/new?title=Find%20Cycles%20using%20DFS)
+
+#### Task 18.3 - Find Paths using BFS
 
 Breadth first search (BFS) traverses a graph by simultaneously following *every*
 path from a given vertex until all vertices have been visited. BFS is also
@@ -260,6 +269,8 @@ Your task is to implement the following:
 - `boolean hasPath(Graph g, int from, int to)` - An iterative implementation of
   a BFS traversal that confirms if a path exists between vertices `from` and
   `to`.
+
+[Open an issue for Task 18.3](../../issues/new?title=Find%20Paths%20using%20BFS)
 
 ### Testing
 
